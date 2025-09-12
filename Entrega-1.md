@@ -41,5 +41,5 @@ El sistema abarcará:
 
 ## 5. Implementación en Django
 
-Todos los items requeridos para este punto que apliquen, se encuentran actualmente en el repositorio .
+Todos los items requeridos de este punto para los cuales se aplique, se encuentran actualmente en el repositorio .
 
