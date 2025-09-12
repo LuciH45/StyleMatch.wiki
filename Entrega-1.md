@@ -39,7 +39,7 @@ El sistema abarcará:
 
 ## 4. Diagrama de arquitectura
 
-<img width="291" height="615" alt="image" src="https://github.com/user-attachments/assets/ce27e27c-c1c4-4e10-8d65-efc393fa7cb2" />
+<img width="398" height="921" alt="Untitled (1)" src="https://github.com/user-attachments/assets/e8861ed0-e47b-430a-9b7f-2cf12fb1c44a" />
 
 ## 5. Implementación en Django
 
