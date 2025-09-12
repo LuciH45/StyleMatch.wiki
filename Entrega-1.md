@@ -39,6 +39,8 @@ El sistema abarcará:
 
 ## 4. Diagrama de arquitectura
 
+<img width="291" height="615" alt="image" src="https://github.com/user-attachments/assets/ce27e27c-c1c4-4e10-8d65-efc393fa7cb2" />
+
 ## 5. Implementación en Django
 
 Todos los items requeridos de este punto para los cuales se aplique, se encuentran actualmente en el repositorio .
