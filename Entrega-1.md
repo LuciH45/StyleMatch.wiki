@@ -35,7 +35,7 @@ El sistema abarcará:
 
 ## 3. Diagrama de clases
 
-<img width="4000" height="1000" alt="Diagrama en blanco (1)" src="https://github.com/user-attachments/assets/6eecc49e-66ae-4115-bc3e-8438a875c194" />
+<img width="4000" height="500" alt="Diagrama en blanco (1)" src="https://github.com/user-attachments/assets/6eecc49e-66ae-4115-bc3e-8438a875c194" />
 
 ## 4. Diagrama de arquitectura
 
