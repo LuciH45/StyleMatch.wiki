@@ -2,6 +2,8 @@
 
 ## 1. Logo equipo
 
+![StyleMatch logo](https://github.com/user-attachments/assets/79f127fa-5700-4ebb-b11a-13458055b0f2)
+
 ## 2. Modelo verbal definitivo
 El proyecto StyleMatch consiste en el desarrollo de una tienda virtual de ropa con un asistente de estilo integrado, cuyo propósito es ayudar a las personas a vestirse con confianza y estilo sin necesidad de ser expertas en moda. A través de un motor de recomendación basado en inteligencia artificial y color matching, la plataforma sugerirá combinaciones de prendas, accesorios y outfits completos que se adapten al tono de piel y preferencias personales.
 
