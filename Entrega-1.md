@@ -43,7 +43,3 @@ El sistema abarcará:
 
 <img width="398" height="921" alt="Untitled (1)" src="https://github.com/user-attachments/assets/e8861ed0-e47b-430a-9b7f-2cf12fb1c44a" />
 
-## 5. Implementación en Django
-
-Todos los items requeridos de este punto para los cuales se aplique, se encuentran actualmente en el repositorio .
-
