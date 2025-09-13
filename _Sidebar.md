@@ -7,3 +7,4 @@
 
 ## Importante
 - [Guia de estilo de programación](guia-de-estilo-de-programacion)
+- [Reglas de programación](reglas-de-programacion)
