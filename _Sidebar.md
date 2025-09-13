@@ -4,3 +4,6 @@
 ## Entregables 
 
 - [Entrega 1](Entrega-1)
+
+## Importante
+- [Guia de estilo de programación](guia-de-estilo-de-programacion)
