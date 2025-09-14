@@ -21,7 +21,7 @@ Estas reglas son obligatorias para todos los miembros del equipo durante el desa
 ## 3. Reglas para Modelos (models.py)
 - Cada entidad del dominio debe tener un modelo asociado (ejemplo: Usuario, Carrito, PrendaSeleccionada).
 
-# 4. Reglas para Templates (HTML)
+## 4. Reglas para Templates (HTML)
 
 - Todos los templates deben estar en formato HTML válido.
 - No se debe poner lógica compleja en los templates (máx. bucles y condicionales simples).
