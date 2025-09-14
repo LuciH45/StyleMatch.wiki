@@ -6,8 +6,8 @@ Estas reglas son obligatorias para todos los miembros del equipo durante el desa
 
 - Toda ruta debe estar asociada a un View válido.
 
-- Las rutas deben seguir un patrón semántico y en minúsculas.
-👉 Ejemplo: /usuarios/login/, /carrito/agregar/.
+- Las rutas deben seguir un patrón semántico y en minúsculas. 
+Ejemplo: /usuarios/login/, /carrito/agregar/.
 
 - No se permiten rutas “huérfanas” (definidas pero sin vista asociada).
 
